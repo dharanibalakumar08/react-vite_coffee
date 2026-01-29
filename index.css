@@ -1,0 +1,27 @@
+html {
+    scroll-behavior: smooth;
+}
+#about {
+    scroll-margin-top: 140px;
+}
+#contact {
+    scroll-margin-top: 120px;
+}
+
+.text-shadow {
+  text-shadow: 2px 4px 10px rgba(0,0,0,0.5);
+}
+
+.hero {
+    min-height: 100vh;
+    background: url("/coffeewallpaper05.jpeg") center / cover no-repeat;
+    color: #f5efe6;
+}
+
+.delivery {
+    min-height: 70vh;
+    background: url("/dinewallpaper9.jpeg") center / cover no-repeat;
+}
+.card {
+    backdrop-filter: blur(6px);
+}
